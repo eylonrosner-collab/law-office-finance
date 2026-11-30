@@ -2625,8 +2625,94 @@
       },
       "sharonExpenses": 0,
       "oritExpenses": 664
+    },
+    "2026-11": {
+      "billingHours": 290,
+      "retainerHours": 90.5,
+      "totalBillings": 149000,
+      "billingExpenses": 766,
+      "retainerFee": 50000,
+      "sharonBilling": 66974,
+      "oritBilling": 67326,
+      "incomeWithVAT": 142784,
+      "vatToPay": 21755,
+      "expensesWithVAT": 0,
+      "expenses": [
+        {
+          "ACTID": 10001,
+          "Category": 2,
+          "amount": 295,
+          "billingDescription": "כריכות + שליחות לביה\"ד לפי חשבונית גלירוי מס' 30235",
+          "date": "2026-11-02",
+          "description": "הוצאות כלליות",
+          "registeredBy": "שרון לולצ'י"
+        },
+        {
+          "ACTID": 10001,
+          "Category": 2,
+          "amount": 46,
+          "billingDescription": "חניה",
+          "date": "2026-11-08",
+          "description": "הוצאות כלליות",
+          "registeredBy": "אורית זילוני-קליינמן"
+        },
+        {
+          "ACTID": 10001,
+          "Category": 2,
+          "amount": 17,
+          "billingDescription": "חניה",
+          "date": "2026-11-09",
+          "description": "הוצאות כלליות",
+          "registeredBy": "אורית זילוני-קליינמן"
+        },
+        {
+          "ACTID": 10001,
+          "Category": 2,
+          "amount": 100,
+          "billingDescription": "חניה",
+          "date": "2026-11-11",
+          "description": "הוצאות כלליות",
+          "registeredBy": "אורית זילוני-קליינמן"
+        },
+        {
+          "ACTID": 10001,
+          "Category": 2,
+          "amount": 28,
+          "billingDescription": "חניה",
+          "date": "2026-11-22",
+          "description": "הוצאות כלליות",
+          "registeredBy": "אורית זילוני-קליינמן"
+        },
+        {
+          "ACTID": 10001,
+          "Category": 2,
+          "amount": 329,
+          "billingDescription": "כריכות צו צמניעה לפי חשבונית גלירוי 30296",
+          "date": "2026-11-24",
+          "description": "הוצאות כלליות",
+          "registeredBy": "שרון לולצ'י"
+        },
+        {
+          "ACTID": 10001,
+          "Category": 2,
+          "amount": 89,
+          "billingDescription": "חניה",
+          "date": "2026-11-29",
+          "description": "הוצאות כלליות",
+          "registeredBy": "אורית זילוני-קליינמן"
+        }
+      ],
+      "workDays": 22,
+      "actualVATPaid": "",
+      "openInvoices": 288757,
+      "avgDaysOverdue": 97,
+      "activeClients": 15,
+      "profitDistribution": "",
+      "notes": "",
+      "transfers": [],
+      "savedAt": "30/11/2026 18:55"
     }
   },
   "avgVAT": 2500,
-  "lastUpdate": "2026-11-30T16:51:35.106Z"
+  "lastUpdate": "2026-11-30T16:55:39.392Z"
 }
