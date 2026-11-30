@@ -2710,7 +2710,7 @@
       "profitDistribution": "",
       "notes": "",
       "transfers": [],
-      "savedAt": "30/11/2026 18:55",
+      "savedAt": "30/11/2026 18:59",
       "expenseRefunds": {
         "odcanit_0": {
           "refund": false,
@@ -2746,5 +2746,5 @@
     }
   },
   "avgVAT": 2500,
-  "lastUpdate": "2026-11-30T16:59:06.013Z"
+  "lastUpdate": "2026-11-30T16:59:21.963Z"
 }
