@@ -2628,15 +2628,46 @@
     },
     "2026-11": {
       "billingHours": 290,
-      "retainerHours": 90.5,
       "totalBillings": 149000,
       "billingExpenses": 766,
       "retainerFee": 50000,
+      "retainerHours": 90.5,
+      "workDays": 22,
+      "incomeWithVAT": 142784,
+      "expensesWithVAT": 0,
+      "vatToPay": 21755,
+      "actualVATPaid": "",
+      "openInvoices": 288757,
+      "avgDaysOverdue": 97,
+      "profitDistribution": "",
+      "notes": "",
+      "transfers": [
+        {
+          "partner": "sharon",
+          "profitAmount": "58000",
+          "expensesAmount": "",
+          "transferDate": "30/11/2026",
+          "referenceNumber": "1056",
+          "transferredBy": "",
+          "notes": "",
+          "total": 58000,
+          "savedAt": "30.11.2026, 19:01:57"
+        },
+        {
+          "partner": "orit",
+          "profitAmount": "58000",
+          "expensesAmount": "280",
+          "transferDate": "30/11/2026",
+          "referenceNumber": "1077",
+          "transferredBy": "",
+          "notes": "",
+          "total": 58280,
+          "savedAt": "30.11.2026, 19:02:06"
+        }
+      ],
       "sharonBilling": 66974,
       "oritBilling": 67326,
-      "incomeWithVAT": 142784,
-      "vatToPay": 21755,
-      "expensesWithVAT": 0,
+      "activeClients": 15,
       "expenses": [
         {
           "ACTID": 10001,
@@ -2702,37 +2733,6 @@
           "registeredBy": "אורית זילוני-קליינמן"
         }
       ],
-      "workDays": 22,
-      "actualVATPaid": "",
-      "openInvoices": 288757,
-      "avgDaysOverdue": 97,
-      "activeClients": 15,
-      "profitDistribution": "",
-      "notes": "",
-      "transfers": [
-        {
-          "partner": "sharon",
-          "profitAmount": "58000",
-          "expensesAmount": "",
-          "transferDate": "30/11/2026",
-          "referenceNumber": "1056",
-          "transferredBy": "",
-          "notes": "",
-          "total": 58000,
-          "savedAt": "30.11.2026, 19:01:57"
-        },
-        {
-          "partner": "orit",
-          "profitAmount": "58000",
-          "expensesAmount": "280",
-          "transferDate": "30/11/2026",
-          "referenceNumber": "1077",
-          "transferredBy": "",
-          "notes": "",
-          "total": 58280,
-          "savedAt": "30.11.2026, 19:02:06"
-        }
-      ],
       "savedAt": "30/11/2026 19:02",
       "expenseRefunds": {
         "odcanit_0": {
@@ -2769,5 +2769,5 @@
     }
   },
   "avgVAT": 2500,
-  "lastUpdate": "2026-11-30T17:02:16.494Z"
+  "lastUpdate": "2026-11-30T17:02:23.628Z"
 }
