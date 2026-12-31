@@ -1670,7 +1670,7 @@ function App() {
         const netProfit = income0 - expenses0;
         const perPartner = netProfit / 2;
         const totalB    = parseFloat(d.totalBillings||0);
-        const retainerF = parseFloat(d.retainerFee||50000);
+        const retainerF = parseFloat(d.retainerFee != null && d.retainerFee !== '' ? d.retainerFee : 50000);
         const regularBillings = totalB - retainerF;
         const billingH  = parseFloat(d.billingHours||0);
         const retainerH = parseFloat(d.retainerHours||0);
@@ -1753,7 +1753,7 @@ function App() {
         const prevExpenses0 = parseFloat(prevD.expensesWithVAT||0)/1.18;
         const prevNetProfit = prevIncome0 - prevExpenses0;
         const prevTotalB    = parseFloat(prevD.totalBillings||0);
-        const prevRetainerF = parseFloat(prevD.retainerFee||50000);
+        const prevRetainerF = parseFloat(prevD.retainerFee != null && prevD.retainerFee !== '' ? prevD.retainerFee : 50000);
         const prevRegularBillings = prevTotalB - prevRetainerF;
         const prevBillingH  = parseFloat(prevD.billingHours||0);
         const prevRetainerH = parseFloat(prevD.retainerHours||0);
@@ -1815,7 +1815,7 @@ function App() {
                         </tr>
                         <tr style="border-bottom: 1px solid #e5e7eb;">
                             <td style="padding: 8px 5px; color: #6b7280; font-size: 14px;">דמי ריטיינר</td>
-                            <td style="padding: 8px 5px; text-align: left; font-weight: 700; font-size: 14px;">${fmtNum(retainerF)}</td>
+                            <td style="padding: 8px 5px; text-align: left; font-weight: 700; font-size: 14px;">${retainerF === 0 ? '₪0' : fmtNum(retainerF)}</td>
                         </tr>
                         <tr style="background: #f0fdfa; border-bottom: 2px solid #14b8a6;">
                             <td style="padding: 8px 5px; color: #0d9488; font-weight: 600; font-size: 14px;">סה"כ חיובים</td>

@@ -1009,12 +1009,12 @@
     },
     "2025-01": {
       "billingHours": 273.75,
-      "totalBillings": 155607.5,
+      "totalBillings": 154227.25,
       "billingExpenses": "",
       "retainerFee": 50000,
       "retainerHours": 71.5,
       "workDays": 22,
-      "incomeWithVAT": 115504.2,
+      "incomeWithVAT": 120944.7,
       "expensesWithVAT": 15424,
       "vatToPay": 17619.29,
       "actualVATPaid": 15931,
@@ -1241,7 +1241,7 @@
     },
     "2025-12": {
       "billingHours": 190.75,
-      "totalBillings": 122475,
+      "totalBillings": 129675,
       "billingExpenses": "",
       "retainerFee": 50000,
       "retainerHours": 41.25,
@@ -1539,7 +1539,7 @@
       ],
       "sharonBilling": 63468,
       "oritBilling": 115995,
-      "activeClients": 21,
+      "activeClients": 22,
       "savedAt": "24/03/2026 19:07",
       "expenses": [
         {
@@ -1832,8 +1832,8 @@
           "savedAt": "6.6.2026, 12:44:06"
         }
       ],
-      "sharonBilling": 62372,
-      "oritBilling": 65463,
+      "sharonBilling": 63047,
+      "oritBilling": 66138,
       "activeClients": 18,
       "expenses": [
         {
@@ -2025,8 +2025,8 @@
           "savedAt": "12.7.2026, 21:07:37"
         }
       ],
-      "sharonBilling": 54107,
-      "oritBilling": 79958,
+      "sharonBilling": 57257,
+      "oritBilling": 83108,
       "activeClients": 22,
       "savedAt": "16/07/2026 14:01",
       "expenses": [
@@ -2076,9 +2076,9 @@
       "oritExpenses": 70.8
     },
     "2026-07": {
-      "billingHours": 213.75,
-      "totalBillings": 135963,
-      "billingExpenses": 710,
+      "billingHours": 214.25,
+      "totalBillings": 136313,
+      "billingExpenses": 729,
       "retainerFee": 50000,
       "retainerHours": 38,
       "workDays": 22,
@@ -2114,7 +2114,7 @@
           "savedAt": "30.7.2026, 16:15:57"
         }
       ],
-      "sharonBilling": 66224,
+      "sharonBilling": 66574,
       "oritBilling": 69739,
       "activeClients": 21,
       "expenses": [
@@ -2217,8 +2217,8 @@
       "oritExpenses": 667.8100000000001
     },
     "2026-08": {
-      "billingHours": 202.75,
-      "totalBillings": 133198,
+      "billingHours": 204.75,
+      "totalBillings": 134398,
       "billingExpenses": 603,
       "retainerFee": 50000,
       "retainerHours": 28.5,
@@ -2256,7 +2256,7 @@
         }
       ],
       "sharonBilling": 48608,
-      "oritBilling": 84590,
+      "oritBilling": 85790,
       "activeClients": 20,
       "expenses": [
         {
@@ -2306,10 +2306,10 @@
       "oritExpenses": 0
     },
     "2026-09": {
-      "billingHours": 150,
-      "totalBillings": "123545",
+      "billingHours": 139,
+      "totalBillings": "66945",
       "billingExpenses": 2778,
-      "retainerFee": "50000",
+      "retainerFee": "0",
       "retainerHours": 21.25,
       "workDays": 22,
       "incomeWithVAT": 141291,
@@ -2344,8 +2344,8 @@
           "savedAt": "1.10.2026, 19:40:30"
         }
       ],
-      "sharonBilling": 43143,
-      "oritBilling": 29648,
+      "sharonBilling": 36921,
+      "oritBilling": 30025,
       "activeClients": 17,
       "expenses": [
         {
@@ -2499,10 +2499,10 @@
       "oritExpenses": 574.4000000000001
     },
     "2026-10": {
-      "billingHours": 228.75,
-      "totalBillings": 187863,
+      "billingHours": 227.25,
+      "totalBillings": 186888,
       "billingExpenses": 1208,
-      "retainerFee": "50000",
+      "retainerFee": "100000",
       "retainerHours": 45.25,
       "workDays": 21,
       "incomeWithVAT": 186706,
@@ -2537,7 +2537,7 @@
           "savedAt": "29.10.2026, 17:59:21"
         }
       ],
-      "sharonBilling": 60773,
+      "sharonBilling": 59798,
       "oritBilling": 127090,
       "activeClients": 23,
       "expenses": [
@@ -2665,8 +2665,8 @@
           "savedAt": "30.11.2026, 19:02:06"
         }
       ],
-      "sharonBilling": 66974,
-      "oritBilling": 67326,
+      "sharonBilling": 74324,
+      "oritBilling": 74676,
       "activeClients": 15,
       "expenses": [
         {
@@ -2964,5 +2964,5 @@
     }
   },
   "avgVAT": 2500,
-  "lastUpdate": "2026-12-31T17:48:09.459Z"
+  "lastUpdate": "2026-12-31T18:27:41.208Z"
 }
