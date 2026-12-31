@@ -2766,6 +2766,145 @@
       },
       "sharonExpenses": 0,
       "oritExpenses": 280
+    },
+    "2026-12": {
+      "billingHours": 286.75,
+      "totalBillings": 103663,
+      "billingExpenses": 2491,
+      "retainerFee": 0,
+      "retainerHours": 46.5,
+      "workDays": 23,
+      "incomeWithVAT": 58434,
+      "expensesWithVAT": 0,
+      "vatToPay": 8914,
+      "actualVATPaid": "",
+      "openInvoices": 319844,
+      "avgDaysOverdue": 99,
+      "profitDistribution": "",
+      "notes": "",
+      "transfers": [],
+      "sharonBilling": 50228,
+      "oritBilling": 53435,
+      "activeClients": 21,
+      "expenses": [
+        {
+          "ACTID": 7,
+          "Category": 2,
+          "amount": 70.8,
+          "billingDescription": "נסיעה לראשלצ וחזרה (למאיה)",
+          "date": "2026-12-01",
+          "description": "נסיעה לפי ק\"מ",
+          "registeredBy": "אורית זילוני-קליינמן"
+        },
+        {
+          "ACTID": 7,
+          "Category": 2,
+          "amount": 3.54,
+          "billingDescription": "יעוץ בענין הסכמי פרישה -קרנות חיצוניות",
+          "date": "2026-12-01",
+          "description": "נסיעה לפי ק\"מ",
+          "registeredBy": "אורית זילוני-קליינמן"
+        },
+        {
+          "ACTID": 7,
+          "Category": 2,
+          "amount": 1.18,
+          "billingDescription": "יעוץ לאורית בענין מענה נוסף למכלוף",
+          "date": "2026-12-01",
+          "description": "נסיעה לפי ק\"מ",
+          "registeredBy": "אורית זילוני-קליינמן"
+        },
+        {
+          "ACTID": 10001,
+          "Category": 2,
+          "amount": 62.1,
+          "billingDescription": "חניה (חניוני ימית מס קבלה 6/1971/84)",
+          "date": "2026-12-01",
+          "description": "הוצאות כלליות",
+          "registeredBy": "שרון לולצ'י"
+        },
+        {
+          "ACTID": 7,
+          "Category": 2,
+          "amount": 472,
+          "billingDescription": "נסיעה הלוך חזור לירושלים",
+          "date": "2026-12-01",
+          "description": "נסיעה לפי ק\"מ",
+          "registeredBy": "שרון לולצ'י"
+        },
+        {
+          "ACTID": 10001,
+          "Category": 2,
+          "amount": 149,
+          "billingDescription": "כריכות (1 עותק) לפי חשבונית גלירוי  29827 - - עבודה שבוצעה ביולי 26 ובשל טעות לא שולמה ולא חוייבה בחשבון יולי",
+          "date": "2026-12-03",
+          "description": "הוצאות כלליות",
+          "registeredBy": "שרון לולצ'י"
+        },
+        {
+          "ACTID": 7,
+          "Category": 2,
+          "amount": 188.8,
+          "billingDescription": "נסיעה למכללה וחזרה",
+          "date": "2026-12-15",
+          "description": "נסיעה לפי ק\"מ",
+          "registeredBy": "אורית זילוני-קליינמן"
+        },
+        {
+          "ACTID": 10001,
+          "Category": 2,
+          "amount": 407.01,
+          "billingDescription": "שליחויות לביה\"ד ולמשרד אלעד מורג לפי חשבונית יוריסט 16523",
+          "date": "2026-12-20",
+          "description": "הוצאות כלליות",
+          "registeredBy": "שרון לולצ'י"
+        },
+        {
+          "ACTID": 10001,
+          "Category": 2,
+          "amount": 1008,
+          "billingDescription": "צילומים וכריכות הודעת ערעור + תיק מוצגים לפי חשבונית גלירוי30416",
+          "date": "2026-12-20",
+          "description": "הוצאות כלליות",
+          "registeredBy": "שרון לולצ'י"
+        },
+        {
+          "ACTID": 10001,
+          "Category": 2,
+          "amount": 149,
+          "billingDescription": "כריכות (העתקים נוספים) לפי חשבונית גלירוי 29827",
+          "date": "2026-12-20",
+          "description": "הוצאות כלליות",
+          "registeredBy": "שרון לולצ'י"
+        },
+        {
+          "ACTID": 7,
+          "Category": 2,
+          "amount": 236,
+          "billingDescription": "נסיעה לאור יהודה הלוך חזור",
+          "date": "2026-12-24",
+          "description": "נסיעה לפי ק\"מ",
+          "registeredBy": "שרון לולצ'י"
+        },
+        {
+          "ACTID": 7,
+          "Category": 2,
+          "amount": 118,
+          "billingDescription": "הלוך חזור לחיפה",
+          "date": "2026-12-28",
+          "description": "נסיעה לפי ק\"מ",
+          "registeredBy": "שרון לולצ'י"
+        },
+        {
+          "ACTID": 10001,
+          "Category": 2,
+          "amount": 73.5,
+          "billingDescription": "חניה",
+          "date": "2026-12-28",
+          "description": "הוצאות כלליות",
+          "registeredBy": "שרון לולצ'י"
+        }
+      ]
     }
   },
   "avgVAT": 2500,
