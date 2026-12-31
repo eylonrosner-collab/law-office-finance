@@ -2768,24 +2768,24 @@
       "oritExpenses": 280
     },
     "2026-12": {
-      "billingHours": 286.75,
-      "totalBillings": 103663,
+      "billingHours": 284.75,
+      "totalBillings": 157463,
       "billingExpenses": 2491,
-      "retainerFee": 0,
+      "retainerFee": 50000,
       "retainerHours": 46.5,
       "workDays": 23,
       "incomeWithVAT": 58434,
       "expensesWithVAT": 0,
       "vatToPay": 8914,
       "actualVATPaid": "",
-      "openInvoices": 319844,
-      "avgDaysOverdue": 99,
+      "openInvoices": 391703,
+      "avgDaysOverdue": 96,
       "profitDistribution": "",
       "notes": "",
       "transfers": [],
-      "sharonBilling": 50228,
-      "oritBilling": 53435,
-      "activeClients": 21,
+      "sharonBilling": 54028,
+      "oritBilling": 103435,
+      "activeClients": 20,
       "expenses": [
         {
           "ACTID": 7,
@@ -2908,5 +2908,5 @@
     }
   },
   "avgVAT": 2500,
-  "lastUpdate": "2026-12-31T17:44:55.520Z"
+  "lastUpdate": "2026-12-31T17:45:18.273Z"
 }
