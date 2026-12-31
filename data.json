@@ -2904,9 +2904,65 @@
           "description": "הוצאות כלליות",
           "registeredBy": "שרון לולצ'י"
         }
-      ]
+      ],
+      "expenseRefunds": {
+        "odcanit_0": {
+          "refund": true,
+          "partner": "orit"
+        },
+        "odcanit_1": {
+          "refund": true,
+          "partner": "orit"
+        },
+        "odcanit_2": {
+          "refund": true,
+          "partner": "orit"
+        },
+        "odcanit_3": {
+          "refund": true,
+          "partner": "sharon"
+        },
+        "odcanit_4": {
+          "refund": true,
+          "partner": "sharon"
+        },
+        "odcanit_5": {
+          "refund": false,
+          "partner": "none"
+        },
+        "odcanit_6": {
+          "refund": true,
+          "partner": "orit"
+        },
+        "odcanit_7": {
+          "refund": false,
+          "partner": "none"
+        },
+        "odcanit_8": {
+          "refund": false,
+          "partner": "none"
+        },
+        "odcanit_9": {
+          "refund": false,
+          "partner": "none"
+        },
+        "odcanit_10": {
+          "refund": true,
+          "partner": "sharon"
+        },
+        "odcanit_11": {
+          "refund": true,
+          "partner": "sharon"
+        },
+        "odcanit_12": {
+          "refund": true,
+          "partner": "sharon"
+        }
+      },
+      "sharonExpenses": 961.6,
+      "oritExpenses": 264.32000000000005
     }
   },
   "avgVAT": 2500,
-  "lastUpdate": "2026-12-31T17:46:08.844Z"
+  "lastUpdate": "2026-12-31T17:48:09.459Z"
 }
