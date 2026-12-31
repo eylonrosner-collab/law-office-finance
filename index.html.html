@@ -1579,7 +1579,7 @@ function App() {
         const netProfit = income0 - expenses0;
         const perPartner = netProfit / 2;
         const totalB    = parseFloat(d.totalBillings||0);
-        const retainerF = parseFloat(d.retainerFee||50000);
+        const retainerF = parseFloat(d.retainerFee != null && d.retainerFee !== '' ? d.retainerFee : 50000);
         const regularBillings = totalB - retainerF;
         const billingH  = parseFloat(d.billingHours||0);
         const retainerH = parseFloat(d.retainerHours||0);
@@ -1662,7 +1662,7 @@ function App() {
         const prevExpenses0 = parseFloat(prevD.expensesWithVAT||0)/1.18;
         const prevNetProfit = prevIncome0 - prevExpenses0;
         const prevTotalB    = parseFloat(prevD.totalBillings||0);
-        const prevRetainerF = parseFloat(prevD.retainerFee||50000);
+        const prevRetainerF = parseFloat(prevD.retainerFee != null && prevD.retainerFee !== '' ? prevD.retainerFee : 50000);
         const prevRegularBillings = prevTotalB - prevRetainerF;
         const prevBillingH  = parseFloat(prevD.billingHours||0);
         const prevRetainerH = parseFloat(prevD.retainerHours||0);
