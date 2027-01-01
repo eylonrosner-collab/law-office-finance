@@ -966,18 +966,26 @@ function ReportsModal({ data, avgVAT, onClose }) {
             sharon.billingByHours += sB;
             orit.billingByHours += oB;
             
-            // לחישוב 50/50 צריך להפריד את הריטיינר מהחיובים הרגילים
-            // sB + oB = regular + retFee
+            // לחישוב 50/50: חיוב רגיל = חיוב השותפה פחות חלקה בריטיינר, ואז חצי ריטיינר
             const totalBilling = sB + oB;
-            const totalRegular = totalBilling - retFee;
             const retainerHalf = retFee / 2;
+            const hasShares = d.sharonRetainerShare != null && d.sharonRetainerShare !== ''
+                && d.oritRetainerShare != null && d.oritRetainerShare !== '';
             
-            // חלוקת הרגיל לפי היחס בין sB ל-oB, ואז + חצי ריטיינר
             if (totalBilling > 0) {
-                const sharonRatio = sB / totalBilling;
-                const oritRatio = oB / totalBilling;
-                sharon.billingEqual += (totalRegular * sharonRatio) + retainerHalf;
-                orit.billingEqual += (totalRegular * oritRatio) + retainerHalf;
+                if (hasShares) {
+                    const sShare = parseFloat(d.sharonRetainerShare);
+                    const oShare = parseFloat(d.oritRetainerShare);
+                    sharon.billingEqual += (sB - sShare) + retainerHalf;
+                    orit.billingEqual += (oB - oShare) + retainerHalf;
+                } else {
+                    // נפילה להתנהגות הקודמת רק כששדות החלק בריטיינר חסרים
+                    const totalRegular = totalBilling - retFee;
+                    const sharonRatio = sB / totalBilling;
+                    const oritRatio = oB / totalBilling;
+                    sharon.billingEqual += (totalRegular * sharonRatio) + retainerHalf;
+                    orit.billingEqual += (totalRegular * oritRatio) + retainerHalf;
+                }
             }
             
             sharon.retainerFee += retFee;
@@ -3110,6 +3118,8 @@ function App() {
             retainerFee: retainerFeeVal,
             sharonBilling: sharonRegular + sharonRetainerShare,
             oritBilling:   oritRegular   + oritRetainerShare,
+            sharonRetainerShare,
+            oritRetainerShare,
             incomeWithVAT: result.income?.incomeWithVAT 
                 ? Math.round(parseFloat(result.income.incomeWithVAT)) 
                 : '',
