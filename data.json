@@ -2920,7 +2920,7 @@
       "actualVATPaid": "",
       "openInvoices": 391703,
       "avgDaysOverdue": 96,
-      "profitDistribution": "",
+      "profitDistribution": "40000",
       "notes": "",
       "transfers": [],
       "sharonBilling": 54028,
@@ -3106,5 +3106,5 @@
     }
   },
   "avgVAT": 2500,
-  "lastUpdate": "2027-01-01T04:13:59.859Z"
+  "lastUpdate": "2027-01-01T04:19:13.788Z"
 }
