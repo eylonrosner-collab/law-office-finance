@@ -39,7 +39,9 @@
       "sharonBilling": 78373,
       "oritBilling": 85880,
       "activeClients": 21,
-      "vatCredit": 3464
+      "vatCredit": 3464,
+      "sharonRetainerShare": 10210,
+      "oritRetainerShare": 39790
     },
     "2021-03": {
       "billingHours": 306.25,
@@ -60,7 +62,9 @@
       "sharonBilling": 73495,
       "oritBilling": 114715,
       "activeClients": 17,
-      "vatCredit": 3464
+      "vatCredit": 3464,
+      "sharonRetainerShare": 4545,
+      "oritRetainerShare": 45455
     },
     "2021-04": {
       "billingHours": 236.75,
@@ -81,7 +85,9 @@
       "sharonBilling": 60700,
       "oritBilling": 47735,
       "activeClients": 19,
-      "vatCredit": 0
+      "vatCredit": 0,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 0
     },
     "2021-05": {
       "billingHours": 257.75,
@@ -102,7 +108,9 @@
       "sharonBilling": 70679,
       "oritBilling": 98694,
       "activeClients": 19,
-      "vatCredit": 3496
+      "vatCredit": 3496,
+      "sharonRetainerShare": 10396,
+      "oritRetainerShare": 39604
     },
     "2021-06": {
       "billingHours": 280,
@@ -123,7 +131,9 @@
       "sharonBilling": 61372,
       "oritBilling": 101243,
       "activeClients": 16,
-      "vatCredit": 3496
+      "vatCredit": 3496,
+      "sharonRetainerShare": 7857,
+      "oritRetainerShare": 42143
     },
     "2021-07": {
       "billingHours": 250,
@@ -144,7 +154,9 @@
       "sharonBilling": 70809,
       "oritBilling": 77006,
       "activeClients": 19,
-      "vatCredit": 3335
+      "vatCredit": 3335,
+      "sharonRetainerShare": 32609,
+      "oritRetainerShare": 17391
     },
     "2021-08": {
       "billingHours": 159.5,
@@ -165,7 +177,9 @@
       "sharonBilling": 66458,
       "oritBilling": 38400,
       "activeClients": 16,
-      "vatCredit": 3335
+      "vatCredit": 3335,
+      "sharonRetainerShare": 38050,
+      "oritRetainerShare": 11950
     },
     "2021-09": {
       "billingHours": 162.75,
@@ -186,7 +200,9 @@
       "sharonBilling": 55583,
       "oritBilling": 81815,
       "activeClients": 17,
-      "vatCredit": 3422
+      "vatCredit": 3422,
+      "sharonRetainerShare": 4000,
+      "oritRetainerShare": 46000
     },
     "2021-10": {
       "billingHours": 253,
@@ -207,7 +223,9 @@
       "sharonBilling": 80114,
       "oritBilling": 84374,
       "activeClients": 25,
-      "vatCredit": 3422
+      "vatCredit": 3422,
+      "sharonRetainerShare": 12921,
+      "oritRetainerShare": 37079
     },
     "2021-11": {
       "billingHours": 254.5,
@@ -228,7 +246,9 @@
       "sharonBilling": 93279,
       "oritBilling": 124001,
       "activeClients": 23,
-      "vatCredit": 3768
+      "vatCredit": 3768,
+      "sharonRetainerShare": 22439,
+      "oritRetainerShare": 77561
     },
     "2021-12": {
       "billingHours": 297,
@@ -249,7 +269,9 @@
       "sharonBilling": 78800,
       "oritBilling": 77317,
       "activeClients": 21,
-      "vatCredit": 3768
+      "vatCredit": 3768,
+      "sharonRetainerShare": 17302,
+      "oritRetainerShare": 32698
     },
     "2022-01": {
       "billingHours": 262.5,
@@ -270,7 +292,9 @@
       "sharonBilling": 59635,
       "oritBilling": 63590,
       "activeClients": 28,
-      "vatCredit": 5825
+      "vatCredit": 5825,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 0
     },
     "2022-02": {
       "billingHours": 313.5,
@@ -291,7 +315,9 @@
       "sharonBilling": 120247,
       "oritBilling": 145363,
       "activeClients": 25,
-      "vatCredit": 0
+      "vatCredit": 0,
+      "sharonRetainerShare": 22222,
+      "oritRetainerShare": 77778
     },
     "2022-03": {
       "billingHours": 278.75,
@@ -312,7 +338,9 @@
       "sharonBilling": 65280,
       "oritBilling": 55910,
       "activeClients": 20,
-      "vatCredit": 8735
+      "vatCredit": 8735,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 0
     },
     "2022-04": {
       "billingHours": 182,
@@ -333,7 +361,9 @@
       "sharonBilling": 39313,
       "oritBilling": 137810,
       "activeClients": 22,
-      "vatCredit": 0
+      "vatCredit": 0,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 100000
     },
     "2022-05": {
       "billingHours": 258,
@@ -354,7 +384,9 @@
       "sharonBilling": 74894,
       "oritBilling": 109182,
       "activeClients": 27,
-      "vatCredit": 6536
+      "vatCredit": 6536,
+      "sharonRetainerShare": 6383,
+      "oritRetainerShare": 43617
     },
     "2022-06": {
       "billingHours": 260.75,
@@ -375,7 +407,9 @@
       "sharonBilling": 46124,
       "oritBilling": 93151,
       "activeClients": 26,
-      "vatCredit": 0
+      "vatCredit": 0,
+      "sharonRetainerShare": 1316,
+      "oritRetainerShare": 48684
     },
     "2022-07": {
       "billingHours": 205,
@@ -396,7 +430,9 @@
       "sharonBilling": 87795,
       "oritBilling": 44058,
       "activeClients": 25,
-      "vatCredit": 7886
+      "vatCredit": 7886,
+      "sharonRetainerShare": 27692,
+      "oritRetainerShare": 22308
     },
     "2022-08": {
       "billingHours": 280.75,
@@ -417,7 +453,9 @@
       "sharonBilling": 67255,
       "oritBilling": 109665,
       "activeClients": 25,
-      "vatCredit": 0
+      "vatCredit": 0,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2022-09": {
       "billingHours": 232,
@@ -438,7 +476,9 @@
       "sharonBilling": 52963,
       "oritBilling": 105655,
       "activeClients": 24,
-      "vatCredit": 8080
+      "vatCredit": 8080,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2022-10": {
       "billingHours": 185,
@@ -459,7 +499,9 @@
       "sharonBilling": 60683,
       "oritBilling": 56284,
       "activeClients": 22,
-      "vatCredit": 0
+      "vatCredit": 0,
+      "sharonRetainerShare": 22436,
+      "oritRetainerShare": 27564
     },
     "2022-11": {
       "billingHours": 294.15,
@@ -480,7 +522,9 @@
       "sharonBilling": 86705,
       "oritBilling": 49530,
       "activeClients": 32,
-      "vatCredit": 6802
+      "vatCredit": 6802,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 0
     },
     "2022-12": {
       "billingHours": 248.75,
@@ -501,7 +545,9 @@
       "sharonBilling": 48510,
       "oritBilling": 152815,
       "activeClients": 28,
-      "vatCredit": 0
+      "vatCredit": 0,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 100000
     },
     "2023-01": {
       "billingHours": 320.25,
@@ -522,7 +568,9 @@
       "sharonBilling": 89216,
       "oritBilling": 102571,
       "activeClients": 27,
-      "vatCredit": 2993
+      "vatCredit": 2993,
+      "sharonRetainerShare": 5128,
+      "oritRetainerShare": 44872
     },
     "2023-02": {
       "billingHours": 327.75,
@@ -543,7 +591,9 @@
       "sharonBilling": 62744,
       "oritBilling": 123244,
       "activeClients": 27,
-      "vatCredit": 3141
+      "vatCredit": 3141,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2023-03": {
       "billingHours": 311.5,
@@ -564,7 +614,9 @@
       "sharonBilling": 66896,
       "oritBilling": 111517,
       "activeClients": 26,
-      "vatCredit": 3437
+      "vatCredit": 3437,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2023-04": {
       "billingHours": 180.25,
@@ -585,7 +637,9 @@
       "sharonBilling": 45421,
       "oritBilling": 70344,
       "activeClients": 19,
-      "vatCredit": 3303
+      "vatCredit": 3303,
+      "sharonRetainerShare": 5556,
+      "oritRetainerShare": 44444
     },
     "2023-05": {
       "billingHours": 266.15,
@@ -606,7 +660,9 @@
       "sharonBilling": 61625,
       "oritBilling": 95828,
       "activeClients": 26,
-      "vatCredit": 4011
+      "vatCredit": 4011,
+      "sharonRetainerShare": 7782,
+      "oritRetainerShare": 42218
     },
     "2023-06": {
       "billingHours": 276.25,
@@ -627,7 +683,9 @@
       "sharonBilling": 71865,
       "oritBilling": 93772,
       "activeClients": 32,
-      "vatCredit": 5858
+      "vatCredit": 5858,
+      "sharonRetainerShare": 10383,
+      "oritRetainerShare": 39617
     },
     "2023-07": {
       "billingHours": 305,
@@ -648,7 +706,9 @@
       "sharonBilling": 68678,
       "oritBilling": 103077,
       "activeClients": 22,
-      "vatCredit": 3189
+      "vatCredit": 3189,
+      "sharonRetainerShare": 10738,
+      "oritRetainerShare": 39262
     },
     "2023-08": {
       "billingHours": 256.75,
@@ -669,7 +729,9 @@
       "sharonBilling": 62265,
       "oritBilling": 83140,
       "activeClients": 23,
-      "vatCredit": 3218
+      "vatCredit": 3218,
+      "sharonRetainerShare": 11765,
+      "oritRetainerShare": 38235
     },
     "2023-09": {
       "billingHours": 231.25,
@@ -690,7 +752,9 @@
       "sharonBilling": 56344,
       "oritBilling": 92651,
       "activeClients": 31,
-      "vatCredit": 3205
+      "vatCredit": 3205,
+      "sharonRetainerShare": 9649,
+      "oritRetainerShare": 40351
     },
     "2023-10": {
       "billingHours": 162,
@@ -711,7 +775,9 @@
       "sharonBilling": 45420,
       "oritBilling": 87210,
       "activeClients": 20,
-      "vatCredit": 3305
+      "vatCredit": 3305,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2023-11": {
       "billingHours": 164.25,
@@ -732,7 +798,9 @@
       "sharonBilling": 66460,
       "oritBilling": 58012,
       "activeClients": 19,
-      "vatCredit": 3536
+      "vatCredit": 3536,
+      "sharonRetainerShare": 29348,
+      "oritRetainerShare": 20652
     },
     "2023-12": {
       "billingHours": 202,
@@ -753,7 +821,9 @@
       "sharonBilling": 59255,
       "oritBilling": 54930,
       "activeClients": 24,
-      "vatCredit": 3129
+      "vatCredit": 3129,
+      "sharonRetainerShare": 24910,
+      "oritRetainerShare": 25090
     },
     "2024-01": {
       "billingHours": 263.5,
@@ -774,7 +844,9 @@
       "sharonBilling": 73783,
       "oritBilling": 70006,
       "activeClients": 21,
-      "vatCredit": 3522
+      "vatCredit": 3522,
+      "sharonRetainerShare": 14044,
+      "oritRetainerShare": 35956
     },
     "2024-02": {
       "billingHours": 231.5,
@@ -795,7 +867,9 @@
       "sharonBilling": 58510,
       "oritBilling": 43910,
       "activeClients": 26,
-      "vatCredit": 3443
+      "vatCredit": 3443,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 0
     },
     "2024-03": {
       "billingHours": 234.25,
@@ -816,7 +890,9 @@
       "sharonBilling": 59264,
       "oritBilling": 139571,
       "activeClients": 25,
-      "vatCredit": 3219
+      "vatCredit": 3219,
+      "sharonRetainerShare": 1829,
+      "oritRetainerShare": 98171
     },
     "2024-04": {
       "billingHours": 201.5,
@@ -837,7 +913,9 @@
       "sharonBilling": 65908,
       "oritBilling": 77988,
       "activeClients": 19,
-      "vatCredit": 1404
+      "vatCredit": 1404,
+      "sharonRetainerShare": 12500,
+      "oritRetainerShare": 37500
     },
     "2024-05": {
       "billingHours": 238.5,
@@ -858,7 +936,9 @@
       "sharonBilling": 70758,
       "oritBilling": 91240,
       "activeClients": 24,
-      "vatCredit": 1970
+      "vatCredit": 1970,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2024-06": {
       "billingHours": 179.75,
@@ -879,7 +959,9 @@
       "sharonBilling": 26960,
       "oritBilling": 88840,
       "activeClients": 23,
-      "vatCredit": 2234
+      "vatCredit": 2234,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2024-07": {
       "billingHours": 272.5,
@@ -900,7 +982,9 @@
       "sharonBilling": 77916,
       "oritBilling": 99414,
       "activeClients": 28,
-      "vatCredit": 4391
+      "vatCredit": 4391,
+      "sharonRetainerShare": 3736,
+      "oritRetainerShare": 46264
     },
     "2024-08": {
       "billingHours": 233.5,
@@ -921,7 +1005,9 @@
       "sharonBilling": 115014,
       "oritBilling": 57603,
       "activeClients": 24,
-      "vatCredit": 2563
+      "vatCredit": 2563,
+      "sharonRetainerShare": 32877,
+      "oritRetainerShare": 17123
     },
     "2024-09": {
       "billingHours": 264.25,
@@ -942,7 +1028,9 @@
       "sharonBilling": 59655,
       "oritBilling": 104607,
       "activeClients": 27,
-      "vatCredit": 2749
+      "vatCredit": 2749,
+      "sharonRetainerShare": 1493,
+      "oritRetainerShare": 48507
     },
     "2024-10": {
       "billingHours": 190.5,
@@ -963,7 +1051,9 @@
       "sharonBilling": 48525,
       "oritBilling": 80285,
       "activeClients": 20,
-      "vatCredit": 2404
+      "vatCredit": 2404,
+      "sharonRetainerShare": 2985,
+      "oritRetainerShare": 47015
     },
     "2024-11": {
       "billingHours": 260.5,
@@ -984,7 +1074,9 @@
       "sharonBilling": 70435,
       "oritBilling": 109320,
       "activeClients": 30,
-      "vatCredit": 2615
+      "vatCredit": 2615,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2024-12": {
       "billingHours": 309.5,
@@ -1005,7 +1097,9 @@
       "sharonBilling": 74488,
       "oritBilling": 102000,
       "activeClients": 25,
-      "vatCredit": 7216
+      "vatCredit": 7216,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2025-01": {
       "billingHours": 273.75,
@@ -1027,7 +1121,9 @@
       "oritBilling": 84980,
       "activeClients": 30,
       "savedAt": "17/02/2026 13:32",
-      "vatCredit": 1688
+      "vatCredit": 1688,
+      "sharonRetainerShare": 4545,
+      "oritRetainerShare": 45455
     },
     "2025-02": {
       "billingHours": 244.6,
@@ -1048,7 +1144,9 @@
       "sharonBilling": 51553,
       "oritBilling": 89582,
       "activeClients": 30,
-      "vatCredit": 2380
+      "vatCredit": 2380,
+      "sharonRetainerShare": 4545,
+      "oritRetainerShare": 45455
     },
     "2025-03": {
       "billingHours": 229.75,
@@ -1069,7 +1167,9 @@
       "sharonBilling": 50821,
       "oritBilling": 91009,
       "activeClients": 26,
-      "vatCredit": 2471
+      "vatCredit": 2471,
+      "sharonRetainerShare": 1271,
+      "oritRetainerShare": 48729
     },
     "2025-04": {
       "billingHours": 240.25,
@@ -1090,7 +1190,9 @@
       "sharonBilling": 47880,
       "oritBilling": 108800,
       "activeClients": 20,
-      "vatCredit": 2291
+      "vatCredit": 2291,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2025-05": {
       "billingHours": 247.08,
@@ -1111,7 +1213,9 @@
       "sharonBilling": 34200,
       "oritBilling": 117123,
       "activeClients": 27,
-      "vatCredit": 3430
+      "vatCredit": 3430,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2025-06": {
       "billingHours": 205,
@@ -1132,7 +1236,9 @@
       "sharonBilling": 36038,
       "oritBilling": 108015,
       "activeClients": 25,
-      "vatCredit": 2015
+      "vatCredit": 2015,
+      "sharonRetainerShare": 893,
+      "oritRetainerShare": 49107
     },
     "2025-07": {
       "billingHours": 162.5,
@@ -1153,7 +1259,9 @@
       "sharonBilling": 34664,
       "oritBilling": 80876,
       "activeClients": 18,
-      "vatCredit": 1942
+      "vatCredit": 1942,
+      "sharonRetainerShare": 2239,
+      "oritRetainerShare": 47761
     },
     "2025-08": {
       "billingHours": 167.75,
@@ -1174,7 +1282,9 @@
       "sharonBilling": 29408,
       "oritBilling": 83265,
       "activeClients": 21,
-      "vatCredit": 2244
+      "vatCredit": 2244,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2025-09": {
       "billingHours": 198.5,
@@ -1195,7 +1305,9 @@
       "sharonBilling": 38590,
       "oritBilling": 99220,
       "activeClients": 18,
-      "vatCredit": 3140
+      "vatCredit": 3140,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2025-10": {
       "billingHours": 209,
@@ -1216,7 +1328,9 @@
       "sharonBilling": 58095,
       "oritBilling": 87855,
       "activeClients": 21,
-      "vatCredit": 2257
+      "vatCredit": 2257,
+      "sharonRetainerShare": 980,
+      "oritRetainerShare": 49020
     },
     "2025-11": {
       "billingHours": 241,
@@ -1237,7 +1351,9 @@
       "sharonBilling": 60215,
       "oritBilling": 104268,
       "activeClients": 24,
-      "vatCredit": 2694
+      "vatCredit": 2694,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2025-12": {
       "billingHours": 190.75,
@@ -1258,7 +1374,9 @@
       "sharonBilling": 45433,
       "oritBilling": 84242,
       "activeClients": 22,
-      "vatCredit": 2818
+      "vatCredit": 2818,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2026-01": {
       "billingHours": 232.9,
@@ -1394,7 +1512,9 @@
         }
       },
       "sharonExpenses": 0,
-      "oritExpenses": 300
+      "oritExpenses": 300,
+      "sharonRetainerShare": 1282,
+      "oritRetainerShare": 48718
     },
     "2026-03": {
       "billingHours": 244.75,
@@ -1496,7 +1616,9 @@
         }
       },
       "sharonExpenses": 0,
-      "oritExpenses": 125.4
+      "oritExpenses": 125.4,
+      "sharonRetainerShare": 625,
+      "oritRetainerShare": 49375
     },
     "2026-02": {
       "billingHours": 258.65,
@@ -1650,7 +1772,9 @@
         }
       },
       "sharonExpenses": 141.6,
-      "oritExpenses": 669.07
+      "oritExpenses": 669.07,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2026-04": {
       "billingHours": 223.5,
@@ -1791,7 +1915,9 @@
         }
       },
       "sharonExpenses": 0,
-      "oritExpenses": 232.79000000000002
+      "oritExpenses": 232.79000000000002,
+      "sharonRetainerShare": 19463,
+      "oritRetainerShare": 30537
     },
     "2026-05": {
       "billingHours": 216.75,
@@ -1984,7 +2110,9 @@
         }
       },
       "sharonExpenses": 472,
-      "oritExpenses": 274.2
+      "oritExpenses": 274.2,
+      "sharonRetainerShare": 6787,
+      "oritRetainerShare": 43213
     },
     "2026-06": {
       "billingHours": 217.5,
@@ -2073,7 +2201,9 @@
         }
       },
       "sharonExpenses": 135.72,
-      "oritExpenses": 70.8
+      "oritExpenses": 70.8,
+      "sharonRetainerShare": 342,
+      "oritRetainerShare": 49658
     },
     "2026-07": {
       "billingHours": 214.25,
@@ -2214,7 +2344,9 @@
         }
       },
       "sharonExpenses": 68.99,
-      "oritExpenses": 667.8100000000001
+      "oritExpenses": 667.8100000000001,
+      "sharonRetainerShare": 5921,
+      "oritRetainerShare": 44079
     },
     "2026-08": {
       "billingHours": 204.75,
@@ -2303,7 +2435,9 @@
         }
       },
       "sharonExpenses": 224.2,
-      "oritExpenses": 0
+      "oritExpenses": 0,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     },
     "2026-09": {
       "billingHours": 139,
@@ -2496,7 +2630,9 @@
         }
       },
       "sharonExpenses": 309.5,
-      "oritExpenses": 574.4000000000001
+      "oritExpenses": 574.4000000000001,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 0
     },
     "2026-10": {
       "billingHours": 227.25,
@@ -2624,7 +2760,9 @@
         }
       },
       "sharonExpenses": 0,
-      "oritExpenses": 664
+      "oritExpenses": 664,
+      "sharonRetainerShare": 6630,
+      "oritRetainerShare": 93370
     },
     "2026-11": {
       "billingHours": 290,
@@ -2765,7 +2903,9 @@
         }
       },
       "sharonExpenses": 0,
-      "oritExpenses": 280
+      "oritExpenses": 280,
+      "sharonRetainerShare": 414,
+      "oritRetainerShare": 49586
     },
     "2026-12": {
       "billingHours": 284.75,
@@ -2960,9 +3100,11 @@
         }
       },
       "sharonExpenses": 961.6,
-      "oritExpenses": 264.32000000000005
+      "oritExpenses": 264.32000000000005,
+      "sharonRetainerShare": 0,
+      "oritRetainerShare": 50000
     }
   },
   "avgVAT": 2500,
-  "lastUpdate": "2027-01-01T02:59:59.462Z"
+  "lastUpdate": "2027-01-01T03:09:45.498Z"
 }
